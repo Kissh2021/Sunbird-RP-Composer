@@ -2,13 +2,13 @@
   {
     "name": "rp-composer",
     "description": "Éditeur RP, personnages Tupperbox, modèles et brouillons locaux par salon.",
-    "version": "0.2.2",
+    "version": "0.2.3",
     "author": "Kissh2021",
     "platform": [
       "desktop"
     ],
     "format": "wasm",
-    "url": "https://raw.githubusercontent.com/Kissh2021/Sunbird-RP-Composer/v0.2.2/rp-composer.wasm",
-    "sha256": "83cf45f15b17183d503e943d2a869f64f33350f29ff6dd3df6721e2ce3c1f816"
+    "url": "https://raw.githubusercontent.com/Kissh2021/Sunbird-RP-Composer/v0.2.3/rp-composer.wasm",
+    "sha256": "f81140adf10432382199be9d62185042cf0d66291b6f64315aba4a5d37a1a7a1"
   }
 ]
